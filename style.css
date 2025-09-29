@@ -243,7 +243,7 @@ body {
 
 .testimonios-carousel-container {
     max-width: 800px;
-    margin: 40px auto 0;
+    margin: 5px auto 0;
     position: relative;
     height: 250px; /* Adjust height as needed */
 }
@@ -381,4 +381,114 @@ body {
     color: #FFFFFF; /* White */
     text-align: center;
     padding: 30px 20px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .hero-content {
+        text-align: center;
+        padding: 0;
+    }
+
+    .hero nav {
+        padding: 20px 0 0;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .info-carousel-container {
+        flex-direction: column;
+        margin-top: 200px; /* Adjust for taller header */
+    }
+
+    .info-cfl {
+        padding: 0;
+        border-right: none;
+        border-bottom: 1px solid #E9ECEF; /* Lighter Gray */
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+
+    .carousel-container {
+        padding: 0;
+    }
+
+    .beneficios-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonios-carousel-container {
+        height: auto;
+        padding: 0 20px;
+    }
+
+    .testimonio-item {
+        position: relative;
+        display: none;
+        padding: 20px;
+        opacity: 1;
+        height: auto;
+        width: 100%;
+        top: 0;
+        left: 0;
+        margin-bottom: 40px; /* Add space for arrows */
+    }
+
+    .testimonio-item.active {
+        display: flex;
+    }
+
+    .carousel-arrow {
+        top: auto;
+        bottom: 0;
+        transform: translateY(0);
+    }
+
+    .carousel-arrow.prev {
+        left: 30%;
+    }
+
+    .carousel-arrow.next {
+        right: 30%;
+    }
+
+    .demo-container {
+        padding: 20px;
+        margin-top: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 2em;
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .info-carousel-container {
+        margin-top: 220px; /* Further adjust for header */
+    }
+
+    .beneficio {
+        width: 90%;
+    }
+
+    .cursos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .demo-container {
+        padding: 10px;
+        margin-top: 120px;
+    }
 }
